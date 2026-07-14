@@ -18,10 +18,9 @@ I enjoy building projects that combine technology with human behavior and real-w
 
 ## Projects
 
-### **AI & NLP Project** *(currently building)*
+### **Tesseract - Multi-Agent RAG*
 
-Working on an AI-focused project involving **LLMs, NLP pipelines, databases, and backend workflows**.
-*Still in progress.*
+A multi-agent RAG chatbot built around *Interstellar* — plot, the physics behind it, or what fans actually think — that routes each question to the source best equipped to answer it (screenplay, physics textbook, or an annotated corpus of 41K+ YouTube comments). Uses LangGraph for agent orchestration, Weaviate/FAISS for retrieval, and runs generation fully locally via Qwen3:8B on Ollama.
 
 ### **Weather ETL Pipeline**
 
