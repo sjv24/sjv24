@@ -10,7 +10,7 @@ I enjoy building projects that combine technology with human behavior and real-w
 
 ## Tech Stack
 
-* **Languages:** Python, HTML, CSS
+* **Languages:** Python, HTML, CSS, JavaScript
 * **Libraries & Tools:** NumPy, Pandas
 * **Other Tools:** Git, GitHub, Apache Airflow
 
@@ -18,7 +18,7 @@ I enjoy building projects that combine technology with human behavior and real-w
 
 ## Projects
 
-### **Tesseract - Multi-Agent RAG*
+### *Tesseract - Multi-Agent RAG*
 
 A multi-agent RAG chatbot built around *Interstellar* — plot, the physics behind it, or what fans actually think — that routes each question to the source best equipped to answer it (screenplay, physics textbook, or an annotated corpus of 41K+ YouTube comments). Uses LangGraph for agent orchestration, Weaviate/FAISS for retrieval, and runs generation fully locally via Qwen3:8B on Ollama.
 
