@@ -55,8 +55,8 @@ An internship portal, now being rebuilt with Node.js, Express and PostgreSQL so 
 ### Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sjv24&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sjv24&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=sjv24&show_icons=true&hide_rank=true&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=sjv24&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
